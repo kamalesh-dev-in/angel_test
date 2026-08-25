@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets (.env.example stays tracked)
+.env
+.env.*
+!.env.example
+
+# Generated tick CSV output
+data/
+test_data/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store

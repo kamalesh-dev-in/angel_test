@@ -1,0 +1,15 @@
+{
+  "name": "angel-smartapi-ltp-capture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Angel One SmartAPI websocket LTP capture — NIFTY index ticks to per-minute CSVs (raw-protocol port of flash's backend/src/broker/angel, no smartapi-javascript SDK)",
+  "scripts": {
+    "start": "node capture_angel_ltp.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "otpauth": "^9.3.6",
+    "ws": "^8.18.0"
+  }
+}
